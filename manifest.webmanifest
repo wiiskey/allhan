@@ -3,7 +3,7 @@
   "short_name": "올핸",
   "lang": "ko",
   "description": "만다라트를 쓰고 매일 체크하는 나만의 루틴 앱",
-  "start_url": "./#today",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
